@@ -6,11 +6,11 @@
 
 ## 1. Problema de negocio
 
-[Define la pregunta y quién usaría el informe.]
+Evaluar la calidad de las medidas recolectadas por la estación científica, identificando cantidad de valores ausentes para garantizar la transparencia de los datos antes de su publicación. 
 
 ## 2. Unidad de observación y alcance
 
-[Describe qué representa una fila y qué conclusiones NO permite.]
+Cada registro del dataset representa un individuo (pingüino) medido en el archipiélago Palmer durante las campañas de 2007 a 2009. Se trata de medidas realizadas en determinados años en un lugar especifico por lo cual no permite estimar ni generalizar sobre estas especies.
 
 ## 3. Calidad de datos
 
