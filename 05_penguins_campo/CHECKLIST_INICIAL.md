@@ -6,9 +6,9 @@
 - [ X ] Puedo explicar NOIR y distinguir etiquetas de magnitudes.
 - [ X ] Voy a documentar vacíos y posibles anomalías antes de corregir nada.
 - [ X ] Separaré medidas de centro y dispersión de la interpretación de negocio.
-- [ ] Prepararé gráficos univariantes con título, ejes, leyenda cuando corresponda y unidades.
+- [ X ] Prepararé gráficos univariantes con título, ejes, leyenda cuando corresponda y unidades.
 - [ X ] Haré avances progresivos y dejaré el notebook ejecutable de principio a fin.
-- [ ] Guardaré conclusiones y limitaciones en un README de entrega.
+- [ X ] Guardaré conclusiones y limitaciones en un README de entrega.
 - [ X ] Leer la procedencia de las observaciones y años cubiertos.
 - [ X ] No sustituir ausencias por cero.
 - [ X ] Recordar que un estudio ecológico no es un censo global de especies.

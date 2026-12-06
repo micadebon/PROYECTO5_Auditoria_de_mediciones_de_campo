@@ -42,19 +42,20 @@ El análisis muestra que la especie Adelie predomina en el muestreo (44,19%). La
 
 ## 6. Gráficos
 
-[Incluye o referencia los gráficos del notebook y escribe una lectura de cada uno.]
+Los graficos revelan que la especie Gentoo es significativamente más grande que Adelie y Chinstrap tanto en masa corporal como en longitud de aleta.
 
 ## 7. Hallazgos principales
 
-**Hallazgo 1:** [completar]  
-**Hallazgo 2:** [completar]  
-**Hallazgo 3:** [opcional]
+**Hallazgo 1:** Calidad alta de datos, 344 de registros, con completitud del 100% en especie, isla y año. Solo 11 nulos en sexo (3,20%) y 2 en mediciones físicas (0,58%), conservados sin quitar
+**Hallazgo 2:** Predominio de la especie Adelie y mayores muestras en Isla Biscoe  
+**Hallazgo 3:** La especie Gentoo es ampliamente mas mayor que Adelie y Chinstrap
 
 ## 8. Recomendación y límites
 
-**Recomendación prudente:** [completar]  
-**Limitaciones y datos que faltan:** [completar]
+**Recomendación prudente:** No se pueden utilizar estos datos como estimacion poblacional
+**Limitaciones y datos que faltan:** Ausencia de datos ambientales, 11 registros ausentes de sexo
 
 ## 9. Control de versiones
 
-[Resume brevemente qué avances has registrado y qué cambiarías en la siguiente iteración.]
+- Finalizada la auditoría univariante completa (definición del problema, calidad, tabla NOIR, descriptivos, gráficos y conclusiones).
+- **Siguiente iteración:** La próxima iteración buscaria cruzar variables para entender las causas (analisis bivariante): verificar si las diferencias de tamaño se deben a la especie, al sexo del animal o a la isla donde habitan.
