@@ -48,7 +48,7 @@ Los graficos revelan que la especie Gentoo es significativamente más grande que
 
 **Hallazgo 1:** Calidad alta de datos, 344 de registros, con completitud del 100% en especie, isla y año. Solo 11 nulos en sexo (3,20%) y 2 en mediciones físicas (0,58%), conservados sin quitar
 **Hallazgo 2:** Predominio de la especie Adelie y mayores muestras en Isla Biscoe  
-**Hallazgo 3:** La especie Gentoo es ampliamente mas mayor que Adelie y Chinstrap
+**Hallazgo 3:** La especie Gentoo es ampliamente mayor que Adelie y Chinstrap
 
 ## 8. Recomendación y límites
 

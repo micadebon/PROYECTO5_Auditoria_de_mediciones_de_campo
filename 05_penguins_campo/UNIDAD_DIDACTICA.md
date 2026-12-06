@@ -124,8 +124,8 @@ Abre `PISTAS.md` únicamente cuando no puedas avanzar en una etapa. En cada etap
 
 ## Autoevaluación rápida
 
-- [ ] Puedo defender mi clasificación NOIR sin apelar al tipo de almacenamiento.
-- [ ] Cada medida de centralidad y dispersión tiene interpretación y unidad.
-- [ ] Cada gráfico es apropiado para la escala de la variable.
-- [ ] Los hallazgos se refieren a la unidad de observación correcta.
-- [ ] Las limitaciones del dataset figuran en mi informe.
+- [ x ] Puedo defender mi clasificación NOIR sin apelar al tipo de almacenamiento.
+- [ x ] Cada medida de centralidad y dispersión tiene interpretación y unidad.
+- [ x ] Cada gráfico es apropiado para la escala de la variable.
+- [ x ] Los hallazgos se refieren a la unidad de observación correcta.
+- [ x ] Las limitaciones del dataset figuran en mi informe.
