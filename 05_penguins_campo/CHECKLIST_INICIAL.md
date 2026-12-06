@@ -1,9 +1,9 @@
 # Checklist inicial — Auditoría de mediciones de campo
 
 - [ X ] He leído el objetivo de negocio y comprobado que el conjunto corresponde al proyecto.
-- [ ] He consultado la documentación original y anotado el significado de las unidades.
-- [ ] He definido qué representa una fila y qué no se puede inferir de ella.
-- [ ] Puedo explicar NOIR y distinguir etiquetas de magnitudes.
+- [ X ] He consultado la documentación original y anotado el significado de las unidades.
+- [ X ] He definido qué representa una fila y qué no se puede inferir de ella.
+- [ X ] Puedo explicar NOIR y distinguir etiquetas de magnitudes.
 - [ ] Voy a documentar vacíos y posibles anomalías antes de corregir nada.
 - [ ] Separaré medidas de centro y dispersión de la interpretación de negocio.
 - [ ] Prepararé gráficos univariantes con título, ejes, leyenda cuando corresponda y unidades.

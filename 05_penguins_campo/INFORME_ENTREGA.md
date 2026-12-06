@@ -17,10 +17,7 @@ Cada registro del dataset representa un individuo (pingüino) medido en el archi
 [Documenta ausencias, valores sospechosos y decisiones tomadas.]
 
 ## 4. Clasificación NOIR
-
-| Variable | Escala NOIR | Justificación | Resumen apropiado |
-|---|---|---|---|
-| [nombre] | [clasificación] | [razón] | [tipo de resumen] |
+---See Etapa 03 - Notebook_eda
 
 ## 5. EDA univariante
 
