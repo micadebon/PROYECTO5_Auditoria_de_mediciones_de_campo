@@ -59,3 +59,5 @@ Los graficos revelan que la especie Gentoo es significativamente más grande que
 
 - Finalizada la auditoría univariante completa (definición del problema, calidad, tabla NOIR, descriptivos, gráficos y conclusiones).
 - **Siguiente iteración:** La próxima iteración buscaria cruzar variables para entender las causas (analisis bivariante): verificar si las diferencias de tamaño se deben a la especie, al sexo del animal o a la isla donde habitan.
+
+
