@@ -1,3 +1,4 @@
+![Pinguino](https://th.bing.com/th/id/R.e6cb5ffcb56d1994f9d5c3f33ac9211f?rik=9orasCzReXcM%2fg&riu=http%3a%2f%2fd3i3l3kraiqpym.cloudfront.net%2fwp-content%2fuploads%2f2016%2f04%2f26094914%2fAd%c3%a9lie-Chinstrap-and-gentoo-penguin-species.jpg&ehk=0Cy9AWjOykJ1QTbhtzopFANK6pLNtIPkiNVK6s92%2bGk%3d&risl=&pid=ImgRaw&r=0)
 # 10 proyectos de EDA univariante con datasets reales de R
 
 **Bootcamp Data Analyst · Consolidación individual · NOIR, análisis univariante y gráficos**
