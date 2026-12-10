@@ -1,0 +1,49 @@
+# 🐧 Auditoría de Datos y Análisis Exploratorio (EDA): Pingüinos del Archipiélago Palmer
+
+## 📌 Descripción del Proyecto
+Este proyecto realiza una auditoría de calidad de datos y un Análisis Exploratorio (EDA) univariante y bivariante sobre un dataset ecológico de 344 registros de pingüinos recolectados en el Archipiélago Palmer (Antártida) entre 2007 y 2009. 
+
+El objetivo principal es evaluar la integridad y confiabilidad de las mediciones de campo antes de su publicación, identificar patrones morfológicos entre especies y documentar las limitaciones del muestreo de forma transparente.
+
+---
+
+## 🛠️ Metodología Aplicada
+
+1. **Auditoría de Calidad e Integridad de Datos:**
+   - Detección y documentación de valores ausentes (11 en `sex` y 2 en medidas físicas).
+   - Enfoque metodológico conservador: conservación de datos ausentes sin imputaciones ni eliminación arbitraria de filas para mantener la transparencia del registro original.
+
+2. **Clasificación NOIR de Variables:**
+   - **Nominal:** `species`, `island`, `sex` (categorías sin orden intrínseco).
+   - **Intervalo:** `year` (escala temporal con cero arbitrario).
+   - **Razón:** `bill_length_mm`, `bill_depth_mm`, `flipper_length_mm`, `body_mass_g` (mediciones continuas con cero físico absoluto).
+
+3. **Análisis Estadístico Exploratorio (Univariante y Bivariante):**
+   - **Medidas de Tendencia Central y Dispersión:** Evaluación de medias, medianas, rango intercuartílico (IQR) y desviación estándar, contemplando la asimetría generada por subgrupos.
+   - **Relación Morfométrica:** Análisis de correlación entre longitud de aleta y masa corporal.
+   - **Dimorfismo Sexual:** Comparación de distribución de peso por sexo dentro de cada especie.
+   - **Segregación Geográfica:** Tablas de contingencia para evaluar la distribución de especies por isla.
+
+4. **Visualización de Datos:**
+   - Gráficos de dispersión (`sns.scatterplot`) y barras (`sns.countplot`) construidos en Python (`pandas`, `seaborn`, `matplotlib`).
+
+5. **Control de Versiones y Documentación:**
+   - Flujo de trabajo reproducible utilizando Git y GitHub con commits progresivos y estructurados.
+
+---
+
+## 🔍 Principales Hallazgos
+
+* **Excelente completitud general:** 100% de registros válidos en especie, isla y año; solo 3,20% de nulos en sexo y 0,58% en medidas físicas.
+* **Correlación lineal directa:** Fuerte asociación positiva ($r \approx 0,87$) entre la longitud de aleta y el peso corporal.
+* **Diferenciación por especie:** La especie *Gentoo* presenta una masa corporal significativamente mayor (mediana de 5.000 g) frente a *Adelie* y *Chinstrap* (medianas de ~3.700 g).
+* **Dimorfismo sexual constante:** En las tres especies, los machos pesan entre 400 g y 800 g más que las hembras.
+* **Segregación territorial:** La especie *Gentoo* habita exclusivamente en la Isla Biscoe, mientras que la Isla Torgersen está habitada únicamente por la especie *Adelie*.
+
+---
+
+## 🧰 Tecnologías Utilizadas
+* **Lenguaje:** Python 3.x
+* **Librerías:** Pandas, Seaborn, Matplotlib
+* **Control de Versiones:** Git, GitHub
+* **Entorno:** Jupyter Notebook / Visual Studio Code
